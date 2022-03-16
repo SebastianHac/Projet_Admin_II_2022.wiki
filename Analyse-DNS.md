@@ -6,7 +6,7 @@ source : cahier des charges
 
 ## Solution technique
 
-Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients, ainsi qu'on SOA interne pour les employés au sein de l'entreprise. Nous aurons également besoin d'un résolveur DNS pour les besoins internes de l'entreprise. Il existe de nombreuses solutions à cela:
+Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients, ainsi qu'on SOA interne pour les employés au sein de l'entreprise. Nous aurons également besoin d'un résolveur DNS pour les besoins internes de l'entreprise. Il existe [de nombreuses solutions](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/) à cela:
 
 - Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes, il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux. Il n'est pas configurable difficilement. Disponible que sur linux
 
