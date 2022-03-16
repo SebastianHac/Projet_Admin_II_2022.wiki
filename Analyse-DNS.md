@@ -12,15 +12,15 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 - Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA.
 
-- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible, ainsi que rapide. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme.
+- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base
 
-- PowerDNS : Propose des solutions rapides (Résolver DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple
+- PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple
 
-Le tableau suivant regroupe tout les avantages de ces solutions :
+Le tableau suivant résume toutes ces solutions en détail:
 
-Solution| Documentation| DNSSEC? | | | #5 | #6 | #7 | #8 | #9 | #10 | #11
+Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide 
 --- | --- | --- | --- |--- |--- |--- |--- |--- |--- |--- |---
-Dnsmasq | Faible documentation | V |
-Unbound | Faible documentation | V |
-Bind9  | Grosse documentation | V |
-PowerDNS | Documentation correcte | V |
+Dnsmasq | Faible documentation | V | Linux | V | V
+Unbound | Faible documentation | V | V | V | V
+Bind9  | Grosse documentation | V | V | V | X
+PowerDNS | Documentation correcte | V | Linux | V | ?
