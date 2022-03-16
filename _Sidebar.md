@@ -1,7 +1,7 @@
 # Home
-* [plan de travail de Simon Nolf](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Simon)
-* [plan de travail de Séverin Robert](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Séverin)
-* [plan de travail de Simon Magnes](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Simon-Magnes)
+* [plan de travail de Logan Carlier](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Simon)
+* [plan de travail de Sebastian Hacquin](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Séverin)
+* [plan de travail de Victor Hurt](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/plan-de-travail-Simon-Magnes)
 * [répartition du travail](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki)
 
 
