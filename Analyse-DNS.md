@@ -16,6 +16,8 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 - PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple
 
+- CoreDNS : Il peut être écrit dans de nombreux environements en fonction de sa flexibilité. Il est sous la license Apache License Version 2. Il est très rapide et efficace. Grâce à ses plugins, cela le rend encore plus flexible.
+
 Le tableau suivant résume toutes ces solutions en détail:
 
 Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide | Gratuit? 
@@ -24,3 +26,4 @@ Dnsmasq | Faible documentation | V | Linux | V | V | V
 Unbound | Faible documentation | V | V | V | V | V
 Bind9  | Grosse documentation | V | V | V | X | V
 PowerDNS | Documentation correcte | V | Linux | V | ? | V
+CoreDNS | petit documentation | V | V | V | V | V
