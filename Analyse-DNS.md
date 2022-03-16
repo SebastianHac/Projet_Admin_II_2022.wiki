@@ -32,5 +32,9 @@ CoreDNS | petit documentation | V | V | V | V | V
 
 ## Solution choisie
 
-Nous avons décider d'opter pour Bind9. Les raisons derrières cela est la popularité de ce dernier, qui démontre ces performances ainsi que de sa communautés qui se trouve derrière. La  réputation de Bind n'est plus à prouver, en plus d'être stable, il est multiplateforme, gratuit, supportant DNSSEC ainsi que gratuit. Il supporte l'IPv6, standart à l'heure actuel. Il est également open source.
+Nous avons décider d'opter pour Bind9. Les raisons derrières cela est la popularité de ce dernier, qui démontre ces performances ainsi que de sa communautés qui se trouve derrière. 
+
+La  réputation de Bind n'est plus à prouver, en plus d'être stable, il est multiplateforme, gratuit, supportant DNSSEC ainsi que gratuit. Il supporte l'IPv6, standart à l'heure actuel. Il est également open source.
+
+
 Bind permet aussi d'assurer le rôle de SOA et de Resolver
