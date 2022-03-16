@@ -15,9 +15,9 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 Le tableau suivant regroupe tout les avantages de ces solutions :
 
-Solution| Documentation| | | | #5 | #6 | #7 | #8 | #9 | #10 | #11
+Solution| Documentation| DNSSEC? | | | #5 | #6 | #7 | #8 | #9 | #10 | #11
 --- | --- | --- | --- |--- |--- |--- |--- |--- |--- |--- |---
-Dnsmasq | Faible documentation
-Unbound | Faible documentation
-Bind9  | Grosse documentation
-PowerDNS | Grosse documentation
+Dnsmasq | Faible documentation | V |
+Unbound | Faible documentation | V |
+Bind9  | Grosse documentation | V |
+PowerDNS | Documentation correcte | V |
