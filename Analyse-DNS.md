@@ -8,10 +8,13 @@ Solution technique
 
 Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients, ainsi qu'on SOA interne pour les employés au sein de l'entreprise. Nous aurons également besoin d'un résolveur DNS pour les besoins internes de l'entreprise. Il existe de nombreuses solutions à cela:
 
-- Dnsmasq
-- Unboud
-- Bind9
-- PowerDNS
+- Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes, il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux. Il n'est pas configurable difficilement. Disponible que sur linux
+
+- Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA.
+
+- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible, ainsi que rapide. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme.
+
+- PowerDNS : Propose des solutions rapides (Résolver DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple
 
 Le tableau suivant regroupe tout les avantages de ces solutions :
 
