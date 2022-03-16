@@ -18,6 +18,8 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 - CoreDNS : Il peut être écrit dans de nombreux environements en fonction de sa flexibilité. Il est sous la license Apache License Version 2. Il est très rapide et efficace. Grâce à ses plugins, cela le rend encore plus flexible.
 
+Il existe d'autres solutions moins connues ou payante, tel que [DNS Made Easy](https://dnsmadeeasy.com) par exemple 
+
 ## Le tableau suivant résume toutes ces solutions en détail:
 
 Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide | Gratuit? 
