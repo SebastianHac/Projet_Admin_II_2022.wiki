@@ -3,6 +3,7 @@
 ## Power DNS : 
 - https://www.logiciels.pro/logiciel-saas/powerdns/
 - https://alternativeto.net/software/powerdns/about/
+- https://doc.powerdns.com/authoritative/dnssec/index.html
 
 ## DNS Make Easy : 
 - https://dnsmadeeasy.com
@@ -23,6 +24,12 @@
 - https://alternativeto.net/software/dnsmasq/about/
 - https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
 - https://www.drazzib.com/docs/admin/dnsmasq.html
+
+## CoreDNS : 
+- https://coredns.io/plugins/dnssec/
+- https://www.oreilly.com/library/view/learning-coredns/9781492047957/ch01.html
+- https://stackshare.io/coredns
+- https://coredns.io
 
 
  
