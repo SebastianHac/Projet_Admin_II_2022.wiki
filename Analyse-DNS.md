@@ -18,9 +18,9 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 Le tableau suivant résume toutes ces solutions en détail:
 
-Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide 
+Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide | Gratuit? |
 --- | --- | --- | --- |--- |--- |
-Dnsmasq | Faible documentation | V | Linux | V | V
-Unbound | Faible documentation | V | V | V | V
-Bind9  | Grosse documentation | V | V | V | X
-PowerDNS | Documentation correcte | V | Linux | V | ?
+Dnsmasq | Faible documentation | V | Linux | V | V | V
+Unbound | Faible documentation | V | V | V | V | V
+Bind9  | Grosse documentation | V | V | V | X | V
+PowerDNS | Documentation correcte | V | Linux | V | ? | V
