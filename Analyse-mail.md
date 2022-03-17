@@ -20,7 +20,7 @@ Nous aurons besoin d'un serveur SMTP ainsi qu'une méthode pour récupérer nos 
 L'un de ses points faibles est la personnalisation compliquée. ce dernier est cross plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix
 
 
-- Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix 
+- Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu
 
 
 Nous avons également trouver d'autres altérnatives, mais ces dernières ne valent pas vraiment le détour ([Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html))
@@ -30,11 +30,11 @@ Nous avons également trouver d'autres altérnatives, mais ces dernières ne val
 
 ## Le tableau suivant résume toutes ces solutions en détail:
 
-Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide | Gratuit? 
+Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Rapide | Gratuit? 
 --- | --- | --- | --- |--- |--- | ---
-Dnsmasq | Faible documentation | V | Linux | V | V | V
-Unbound | Faible documentation | V | V | V | V | V
-Bind9  | Grosse documentation | V | V | V | X | V
+Exim | Moyenne documentation | V | Linux | V | V | V
+Postfix | Moyenne documentation | V | V | V | V | V
+Sendmail | A prioris petite documentation | V | V | V | X | V
 
 ## Solution choisie
 
