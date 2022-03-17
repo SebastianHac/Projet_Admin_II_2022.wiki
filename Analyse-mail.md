@@ -23,7 +23,7 @@ L'un de ses points faibles est la personnalisation compliquée. ce dernier est c
 - Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix 
 
 
-Nous avons également trouver d'autres altérnatives, mais ces dernières ne valent pas vraiment le détour ([Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html), 
+Nous avons également trouver d'autres altérnatives, mais ces dernières ne valent pas vraiment le détour ([Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html))
 
 
 
@@ -35,8 +35,6 @@ Solution| Documentation| DNSSEC? | Multiplateforme? | Supporte IPv6 | Rapide | G
 Dnsmasq | Faible documentation | V | Linux | V | V | V
 Unbound | Faible documentation | V | V | V | V | V
 Bind9  | Grosse documentation | V | V | V | X | V
-PowerDNS | Documentation correcte | V | Linux | V | ? | V
-CoreDNS | petit documentation | V | V | V | V | V
 
 ## Solution choisie
 
