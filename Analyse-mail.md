@@ -31,7 +31,7 @@ Nous avons également trouver d'autres altérnatives, ils en existent énorméme
 ## Le tableau suivant résume toutes ces solutions en détail:
 
 Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Gratuit 
---- | --- | --- | --- |--- |--- | ---
+--- | --- | --- | --- |--- |--- 
 Exim | Moyenne documentation | V | Linux | V | V 
 Postfix | Moyenne documentation | V | V | V | V 
 Sendmail | A prioris petite documentation | V | V | V | V 
