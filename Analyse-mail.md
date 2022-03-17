@@ -37,6 +37,9 @@ Postfix | Moyenne documentation | V | V | V | V | V | V
 Sendmail | A prioris petite documentation | V | V | V | V | V | V
 
 SSL : Permet de créer un canal sécurisé entre deux plateforme
+SMTP : Protocole standart de communication
+POP3/IMAP : IMAP et POP3 sont des protocoles Internet standard pour les e-mails
+
 
 ## Solution choisie
 
