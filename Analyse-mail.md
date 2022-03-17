@@ -30,11 +30,13 @@ Nous avons également trouver d'autres altérnatives, ils en existent énorméme
 
 ## Le tableau suivant résume toutes ces solutions en détail:
 
-Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Gratuit 
---- | --- | --- | --- |--- |--- 
-Exim | Moyenne documentation | V | Linux | V | V 
-Postfix | Moyenne documentation | V | V | V | V 
-Sendmail | A prioris petite documentation | V | V | V | V 
+Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Gratuit | SSL | SMTP
+--- | --- | --- | --- |--- |--- | --- | ---
+Exim | Moyenne documentation | V | Linux | V | V | V | V
+Postfix | Moyenne documentation | V | V | V | V | V | V
+Sendmail | A prioris petite documentation | V | V | V | V | V | V
+
+SSL : Permet de créer un canal sécurisé entre deux plateforme
 
 ## Solution choisie
 
