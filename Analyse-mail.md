@@ -23,7 +23,7 @@ L'un de ses points faibles est la personnalisation compliquée. ce dernier est c
 - Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu
 
 
-Nous avons également trouver d'autres altérnatives, ils en existent énormément, mais ces dernières ne valent pas vraiment le détour (Un exemple: [Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html),[surgemail](https://surgemail.com)), [Cyrus](https://www.cyrusimap.org))
+Nous avons également trouver d'autres altérnatives, ils en existent énormément, mais ces dernières ne valent pas vraiment le détour (Un exemple: [Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html),[surgemail](https://surgemail.com), [Cyrus](https://www.cyrusimap.org))
 
 
 
