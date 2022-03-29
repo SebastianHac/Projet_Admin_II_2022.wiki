@@ -4,7 +4,7 @@
 - https://www.logiciels.pro/logiciel-saas/powerdns/
 - https://alternativeto.net/software/powerdns/about/
 - https://doc.powerdns.com/authoritative/dnssec/index.html
-
+- https://www.comparatif-logiciels.fr/logiciel/powerdns/
 ## DNS Make Easy : 
 - https://dnsmadeeasy.com
 
