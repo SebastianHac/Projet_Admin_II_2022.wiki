@@ -17,7 +17,7 @@ Nous aurons besoin d'un serveur SMTP ainsi qu'une méthode pour récupérer nos 
 - Exim : Possède une énorme communauté, ce qui donne accès à pas mal d'aide. Il possède une belle évolutivité. La configuration est très flexible. En effet, il possède une langage pour pouvoir "coder" des scripts de traitement d'e-mails, un peu comme un langage de script). La vitesse de mise en file d'attente peut être plus lente que prévu, et malgré la grosse communauté, la documentation reste tout de même compliquée à trouvé.
 
 - Postfix : élégant, performant, simple à configurer, idéal dans la plupart des cas. Documentation riche et et la conception est axé sur la sécurité.
-L'un de ses points faibles est la personnalisation compliquée. ce dernier est cross plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix
+L'un de ses points faibles est sa personnalisation compliquée. ce dernier est multi plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix
 
 
 - Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu
@@ -51,7 +51,7 @@ POP3/IMAP : IMAP et POP3 sont des protocoles Internet standard pour les e-mails
 
 
 
-Postfix permet aussi d'assurer le rôle de SOA et de Resolver : 
+Dans le cadre de ce projet, nous avons choisis PostFix pour ce qui concerne le mail, et ce pour les raisons suivantes : 
 
 Ce dernier possède énormément de documentation sur internet. De plus, sa configuration est relativement simple, ce qui en fait un excellent choix. Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovecot pour réaliser cela. La sécurisation est relativement simple à implémenter.
 
