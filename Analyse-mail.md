@@ -14,7 +14,7 @@ source : cahier des charges
 
 Nous aurons besoin d'un serveur SMTP ainsi qu'une méthode pour récupérer nos emails (POP ou IMAP)
 
-- Exim : Possède une énorme communauté, ce qui donne accès à pas mal d'aide. Il possède une belle évolutivité. La configuration est très flexible. En effet, il possède une langage pour pouvoir "coder" des scripts de traitement d'e-mails, un peu comme un langage de script). La vitesse de mise en file d'attente peut être plus lente que prévu, et malgré la grosse communauté, la documentation est tout de même compliquée
+- Exim : Possède une énorme communauté, ce qui donne accès à pas mal d'aide. Il possède une belle évolutivité. La configuration est très flexible. En effet, il possède une langage pour pouvoir "coder" des scripts de traitement d'e-mails, un peu comme un langage de script). La vitesse de mise en file d'attente peut être plus lente que prévu, et malgré la grosse communauté, la documentation reste tout de même compliquée à trouvé.
 
 - Postfix : élégant, performant, simple à configurer, idéal dans la plupart des cas. Documentation riche et et la conception est axé sur la sécurité.
 L'un de ses points faibles est la personnalisation compliquée. ce dernier est cross plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix
