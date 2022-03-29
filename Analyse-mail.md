@@ -23,6 +23,7 @@ L'un de ses points faibles est la personnalisation compliquée. ce dernier est c
 - Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu
 
 
+
 Nous avons également trouver d'autres altérnatives, ils en existent énormément, mais ces dernières ne valent pas vraiment le détour (Un exemple: [Axigen](https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html), [surgemail](https://surgemail.com), [Cyrus](https://www.cyrusimap.org))
 
 
@@ -31,10 +32,10 @@ Nous avons également trouver d'autres altérnatives, ils en existent énorméme
 ## Le tableau suivant résume toutes ces solutions en détail:
 
 Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Gratuit | SSL | SMTP
---- | --- | --- | --- |--- |--- | --- | ---
-Exim | Moyenne documentation | V | Linux | V | V | V | V
+--- | --- | --- | --- |--- |--- | --- | --- 
+Exim | Moyenne documentation | V | Linux | V | V | V | V | 
 Postfix | Moyenne documentation | V | V | V | V | V | V
-Sendmail | A prioris petite documentation | V | V | V | V | V | V
+Sendmail | A prioris petite documentation | V | V | V | V | V | 
 
 SSL : Permet de créer un canal sécurisé entre deux plateforme
 SMTP : Protocole standart de communication
@@ -46,7 +47,9 @@ POP3/IMAP : IMAP et POP3 sont des protocoles Internet standard pour les e-mails
 
 
 
-Bind permet aussi d'assurer le rôle de SOA et de Resolver
+Postfix permet aussi d'assurer le rôle de SOA et de Resolver : 
+
+Ce dernier possède énormément de documentation sur internet. De plus, sa configuration est relativement simple, ce qui en fait un excellent choix. Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovecot pour réaliser cela. La sécurisation est relativement simple à implémenter.
 
 
 - source : https://alternativeto.net/software/postfix/
