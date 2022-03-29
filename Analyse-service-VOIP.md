@@ -9,6 +9,7 @@ L’objectif de ce service est de mettre en place un réseau de communication t�
 6. le plan d'adressage doit être clair et simple à faire évoluer
 7. permettre la visioconférence
 8. pouvoir utiliser la téléphonie classique à l'aide de passerelles SIP
+
 # Comparaison des différentes solutions
 |        VoIP        | OS | Flux | SIP | Open Source |
 |-------------------|---------|--------|---------------|--------------|
