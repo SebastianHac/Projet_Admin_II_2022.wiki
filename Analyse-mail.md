@@ -53,7 +53,9 @@ POP3/IMAP : IMAP et POP3 sont des protocoles Internet standard pour les e-mails
 
 Dans le cadre de ce projet, nous avons choisis PostFix pour ce qui concerne le mail, et ce pour les raisons suivantes : 
 
-Ce dernier possède énormément de documentation sur internet. De plus, sa configuration est relativement simple, ce qui en fait un excellent choix. Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovecot pour réaliser cela. La sécurisation est relativement simple à implémenter.
+Ce dernier possède énormément de documentation sur internet, tout en étant gratuit. Sa configuration étant relativement simple et supportant IPv6, cela en fait un excellent choix. 
+
+Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovecot pour réaliser cela. La sécurisation est relativement simple à implémenter. 
 
 
 [source](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL)
