@@ -35,7 +35,7 @@ Solution| Documentation| POP3/IMAP | Multiplateforme? | Supporte IPv6 | Gratuit 
 --- | --- | --- | --- |--- |--- | --- | --- 
 Exim | Moyenne documentation | V | Linux | V | V | V | V | 
 Postfix | Moyenne documentation | V | V | V | V | V | V
-Sendmail | A prioris petite documentation | V | V | V | V | V | 
+Sendmail | A prioris petite documentation | V | V | V | V | V | V
 
 SSL : Permet de créer un canal sécurisé entre deux plateforme
 
