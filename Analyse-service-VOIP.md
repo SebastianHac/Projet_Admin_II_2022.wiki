@@ -51,6 +51,7 @@ Nous avons décidé d’opter pour astérisk comme solution pour mettre en place
 Plus globalement, Asterisk est une solution Open source, gratuite qui nous permet de mettre en place un serveur VoIP qui dispose des fonctionnalités demandées par WoodyToys. C'est aussi la solution numéro 1 mondiale, on retrouve beaucoup d'informations sur le site d'Asterisk mais aussi beaucoup de retour positif et constructif sur le web concernant l'installation et la configuration du serveur.
 
 # Bibliographie
+
 Informations concernant Asterisk : https://www.asterisk.org/
 
 Informations concernant 3CX : https://www.3cx.com/phone-system/
