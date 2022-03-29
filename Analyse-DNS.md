@@ -14,7 +14,7 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 - Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base
 
-- PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple. Il supporte bon nombre de base de données, tel que MySQL ou encore PostgreSQL. Il est multiplateforme et accessible depuis un navigateur.
+- PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple. Il supporte bon nombre de base de données, tel que MySQL ou encore PostgreSQL. Il est multiplateforme car accessible depuis un navigateur.
 
 - CoreDNS : Il peut être écrit dans de nombreux environements en fonction de sa flexibilité. Il est sous la license Apache License Version 2. Il est très rapide et efficace. Grâce à ses plugins, cela le rend encore plus flexible.
 
