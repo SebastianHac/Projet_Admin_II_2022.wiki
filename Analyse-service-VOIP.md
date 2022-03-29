@@ -5,10 +5,9 @@ L’objectif de ce service est de mettre en place un réseau de communication t�
 2. permettre les communications en interne entre chaque poste et en externe (avec les commerciaux en déplacement)
 3. redirection des appels vers certains postes
 4. application sur smartphone pour communiquer
-5. mettre a disposition une boite vocale pour chaque poste
-6. le plan d'adressage doit être clair et simple à faire évoluer
-7. permettre la visioconférence
-8. pouvoir utiliser la téléphonie classique à l'aide de passerelles SIP
+5. le plan d'adressage doit être clair et simple à faire évoluer
+6. permettre la visioconférence
+7. pouvoir utiliser la téléphonie classique à l'aide de passerelles SIP
 
 # Comparaison des différentes solutions
 |        VoIP        | OS | Flux | SIP | Open Source |
