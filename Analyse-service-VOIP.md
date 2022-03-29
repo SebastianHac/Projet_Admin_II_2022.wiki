@@ -51,10 +51,10 @@ Plus globalement, Asterisk est une solution Open source, gratuite qui nous perme
 
 # Bibliographie
 
-Informations concernant Asterisk : https://www.asterisk.org/
+Informations concernant Asterisk : _Site Officiel_, https://www.asterisk.org/
 
-Informations concernant 3CX : https://www.3cx.com/phone-system/
+Informations concernant 3CX : _Site Officiel_, https://www.3cx.com/phone-system/
 
-Informations concernant Elastix : https://www.elastix.org/
+Informations concernant Elastix : _Site Officiel_, https://www.elastix.org/
 
 Listing des solutions : https://en.wikipedia.org/wiki/Comparison_of_VoIP_software
