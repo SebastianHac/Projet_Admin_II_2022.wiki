@@ -1,13 +1,14 @@
-# Objectif
-L’objectif de ce service est de mettre en place un réseau de communication téléphonique par internet. Ce réseau doit être utilisable par les différents postes de l’entreprise (aussi bien en interne qu’en externe pour les commerciaux en déplacement).
 # Besoins techniques
-1. l'entreprise est accessible en VoIP depuis Internet (rediriger ces appels vers le poste de la secrétaire)
-2. permettre les communications en interne entre chaque poste et en externe (avec les commerciaux en déplacement)
-3. redirection des appels vers certains postes
-4. application sur smartphone pour communiquer
-5. le plan d'adressage doit être clair et simple à faire évoluer
-6. permettre la visioconférence
-7. pouvoir utiliser la téléphonie classique à l'aide de passerelles SIP
+
+Notre client souhaite que l’entreprise soit accessible en VoIP depuis internet à partir de l’adresse « contact@woodytoys.be ». Cette adresse correspond au poste de la secrétaire.
+Notre client souhaite également que les employés puissent communiquer entre eux au sein de l’entreprise (mais aussi avec l’extérieur pour les commerciaux en déplacement). Il y aura un total de 5 postes différents :
+-	« Les ouvriers » : il sera divisé en 2 postes et nécessitera 2 numéros 
+-	« La secrétaire » : elle disposera d’un softphone.
+-	« Le service comptable » : il ne pourra pas joindre « la direction ».
+-	« Les commerciaux » : il ne pourra pas joindre « la direction » (les commerciaux devront disposer d’une application sur leur smartphone lorsqu’ils sont en déplacement).
+-	« La direction » : les appels transitent d’abord vers le poste de « La secrétaire ».
+Notre client souhaite aussi que chaque employé profite d’une boite vocale.
+
 
 # Comparaison des différentes solutions
 |        VoIP        | OS | Flux | SIP | Open Source |
