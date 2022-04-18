@@ -13,7 +13,12 @@ Notre client souhaite également que les employés puissent communiquer entre eu
 Notre client souhaite aussi que chaque employé profite d’une boite vocale.
 
 
-# Comparaison des différentes solutions
+# Identification et comparaison des solutions possibles
+
+Il existe beaucoup de solutions permettent de mettre en place un service de VoIP. J'ai décidé d'en retenir quelques-unes qui sont parmi les plus utilisées, les plus documentées et les plus stables du marché.
+
+## Tableau comparatif des solutions
+
 |        VoIP        | OS | Flux | SIP | Open Source |
 |-------------------|---------|--------|---------------|--------------|
 | Asterisk          |Linux/Mac OS| Audio, vidéo    | Oui             | Oui            | 
