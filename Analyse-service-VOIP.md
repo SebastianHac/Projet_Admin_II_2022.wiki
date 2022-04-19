@@ -17,6 +17,12 @@ Notre client souhaite aussi que chaque employé profite d’une **boite vocale**
 
 Il existe beaucoup de solutions permettent de mettre en place un service de VoIP. J'ai décidé d'en retenir quelques-unes qui sont parmi les plus utilisées, les plus documentées et les plus stables du marché.
 
+## Descriptif des solutions possibles
+
+### Asterisk
+
+C'est la solution la plus utilisée, il est le numéro 1 mondial et profite d'une documentation abondante. C'est un framework gratuit et open source qui permet de mettre en place et de configurer simplement un service VoIP. Via Asterisk, on utilise les hôtes comme serveurs de communication et cette dernière se fera par l'intermédiaire du protocole IP PBX. Asterisk
+
 ## Tableau comparatif des solutions
 
 |        VoIP        | OS | Flux | SIP | Open Source |
@@ -60,10 +66,10 @@ Plus globalement, Asterisk est une solution Open source, gratuite qui nous perme
 
 # Bibliographie
 
-Informations concernant Asterisk : _Site Officiel_, https://www.asterisk.org/
+Informations concernant Asterisk : _Site Officiel_, https://www.asterisk.org/, _consulté le 31/03/2022_
 
-Informations concernant 3CX : _Site Officiel_, https://www.3cx.com/phone-system/
+Informations concernant 3CX : _Site Officiel_, https://www.3cx.com/phone-system/, _consulté le 31/03/2022_
 
-Informations concernant Elastix : _Site Officiel_, https://www.elastix.org/
+Informations concernant Elastix : _Site Officiel_, https://www.elastix.org/, _consulté le 31/03/2022_
 
-Listing des solutions : https://en.wikipedia.org/wiki/Comparison_of_VoIP_software
+Listing des solutions : https://en.wikipedia.org/wiki/Comparison_of_VoIP_software, _consulté le 29/03/2022_
