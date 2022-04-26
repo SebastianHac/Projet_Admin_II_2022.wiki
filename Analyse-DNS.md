@@ -18,7 +18,7 @@ Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients
 
 - Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA. [source Unbound](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
-- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base. [source Bind9](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
+- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base. [source Bind9](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#bind-)
 
 - PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Plusieurs bases de données sont compatible, tel que MySQL ou encore PostgreSQL.  Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple. Il est multiplateforme car accessible depuis un navigateur. [Source Unbound](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
