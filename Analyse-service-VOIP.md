@@ -42,12 +42,6 @@ Il existe beaucoup de solutions qui permettent de mettre en place un service de 
 ### Elastix
 * Fonctionne sous 3CX
 * Devenu payant depuis 2016
-## Solution Choisie
-Nous avons décidé d’opter pour astérisk comme solution pour mettre en place un serveur VoIP. Nous avons fait ce choix basé sur les fonctionnalités requises pour la mise en place du prototype demandé, puisque Asterisk met à disposition :
-* Call transfer, la possibilité de rediriger les appels vers certains postes
-* Voicemail, une boite vocale
-* Conference Bridges, une application qui autorise la visioconférence
-* Asterisk Mobile, une application pour smartphone
 
 Plus globalement, Asterisk est une solution Open source, gratuite qui nous permet de mettre en place un serveur VoIP qui dispose des fonctionnalités demandées par WoodyToys. C'est aussi la solution numéro 1 mondiale, on retrouve beaucoup d'informations sur le site d'Asterisk mais aussi beaucoup de retour positif et constructif sur le web concernant l'installation et la configuration du serveur.
 
@@ -70,6 +64,13 @@ C'est la solution la plus utilisée, il est le numéro 1 mondial et profite d'un
 Ci-dessus se trouve un tableau non-exhaustif des solutions existantes mais tout de même les solutions les plus courantes. Il est évident que nous ne choisirons ni Avaya, ni Cisco car ils ne sont pas Open Source et peuvent être seulement mis en place sur une machine Windows.
 
 NB : SIP (Session initiative protocol) permet de passer des appels PC/Mobile via internet (VoIP). La partie vraiment intéressante du protocole SIP est qu’il permet de réduire le coût des communications car les appels entre utilisateurs de ce protocole sont gratuits (et pas de lois restrictives, ni charges).Le protocole permet de passer aussi bien des appels en internes que des appels externes.
+
+## Solution Choisie
+Nous avons décidé d’opter pour astérisk comme solution pour mettre en place un serveur VoIP. Nous avons fait ce choix basé sur les fonctionnalités requises pour la mise en place du prototype demandé, puisque Asterisk met à disposition :
+* Call transfer, la possibilité de rediriger les appels vers certains postes
+* Voicemail, une boite vocale
+* Conference Bridges, une application qui autorise la visioconférence
+* Asterisk Mobile, une application pour smartphone
 
 # Bibliographie
 
