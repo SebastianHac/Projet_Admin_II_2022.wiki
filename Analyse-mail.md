@@ -14,13 +14,13 @@ source : cahier des charges
 
 Nous aurons besoin d'un serveur SMTP ainsi qu'une méthode pour récupérer nos emails (POP ou IMAP)
 
-- Exim : Possède une énorme communauté, ce qui donne accès à pas mal d'aide. Il possède une belle évolutivité. La configuration est très flexible. En effet, il possède une langage pour pouvoir "coder" des scripts de traitement d'e-mails, un peu comme un langage de script). La vitesse de mise en file d'attente peut être plus lente que prévu, et malgré la grosse communauté, la documentation reste tout de même compliquée à trouvé.
+- Exim : Possède une énorme communauté, ce qui donne accès à pas mal d'aide. Il possède une belle évolutivité. La configuration est très flexible. En effet, il possède une langage pour pouvoir "coder" des scripts de traitement d'e-mails, un peu comme un langage de script). La vitesse de mise en file d'attente peut être plus lente que prévu, et malgré la grosse communauté, la documentation reste tout de même compliquée à trouvé. [Source Exim](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL#exim-)
 
 - Postfix : élégant, performant, simple à configurer, idéal dans la plupart des cas. Documentation riche et et la conception est axé sur la sécurité.
-L'un de ses points faibles est sa personnalisation compliquée. ce dernier est multi plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix
+L'un de ses points faibles est sa personnalisation compliquée. ce dernier est multi plateforme. Le point fort de Postfix est vraiment la sécurité. On retrouve énormement de documentation sur ce dernier à propos de cela. La vitesse de mise en file d'attente est élevée avec Postfix. [Source PostFix](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL#postfix-)
 
 
-- Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu
+- Sendmail : possède une configuration impressionnante, est très portable et flexible. Les inconvénients de cette solution sont plus nombreuses, mais la plus problématique est la sécurité relativement faible. Il était très populaire dans le passé (80%) à 4% actuellement. Sendmail est également crossplateforme, comme postfix. Il sagit du MTA le plus connu. [Source SendMail](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL#sendmail-)
 
 
 
