@@ -1,16 +1,18 @@
-# Besoins techniques
-
-Notre client souhaite que l’entreprise soit accessible en VoIP depuis internet à partir de l’adresse « contact@woodytoys.be ». Cette adresse correspond au poste de la secrétaire.
+# Besoins fonctionnels 
 
 Notre client souhaite également que les employés puissent communiquer entre eux au sein de l’entreprise (mais aussi avec l’extérieur pour les commerciaux en déplacement). Il y aura un total de 5 postes différents :
 
--	« Les ouvriers » : il sera divisé en 2 postes et nécessitera 2 numéros 
--	« La secrétaire » : elle disposera d’un **softphone**.
--	« Le service comptable » : il ne pourra pas joindre « la direction ».
--	« Les commerciaux » : il ne pourra pas joindre « la direction » (les commerciaux devront disposer d’une **application** sur leur smartphone lorsqu’ils sont en déplacement).
--	« La direction » : les appels **transitent** d’abord vers le poste de « La secrétaire ».
+* « Les ouvriers » : il sera divisé en 2 postes et nécessitera 2 numéros 
+* « La secrétaire » : elle disposera d’un **softphone**.
+* « Le service comptable » : il ne pourra pas joindre « la direction ».
+* « Les commerciaux » : il ne pourra pas joindre « la direction » (les commerciaux devront disposer d’une **application** sur leur smartphone lorsqu’ils sont en déplacement).
+* « La direction » : les appels **transitent** d’abord vers le poste de « La secrétaire ».
 
 Notre client souhaite aussi que chaque employé profite d’une **boite vocale**.
+
+# Besoins techniques
+
+* 
 
 
 # Identification et comparaison des solutions possibles
