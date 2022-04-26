@@ -14,15 +14,15 @@ source : cahier des charges
 
 Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients, ainsi qu'on SOA interne pour les employés au sein de l'entreprise. Nous aurons également besoin d'un résolveur DNS pour les besoins internes de l'entreprise. Il existe [de nombreuses solutions](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/) à cela:
 
-- Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes, il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux. Il n'est pas configurable difficilement. Disponible que sur linux [source Dnsmasq](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#dnsmasq-)
+- Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes, il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux. Il n'est pas configurable difficilement. Disponible que sur linux. [source Dnsmasq](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#dnsmasq-)
 
-- Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA.
+- Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA. [source Unbound](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
-- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base
+- Bind9 : le système DNS le plus utilisé (70%). Il est extrêmement flexible. Ce dernier possède un code lourd, ce qui le rend peut être un peu moins rapide que ses opposents. La documentation est disponible, ainsi que beaucoup d'exemple de cette technologie sur internet. Ce dernier est multiplateforme. Il possède l'énorme avantage de couvrir toute les fonctionnalités DNS de base. [source Bind9](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
-- PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Plusieurs bases de données sont compatible, tel que MySQL ou encore PostgreSQL.  Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple. Il est multiplateforme car accessible depuis un navigateur.
+- PowerDNS : Propose des solutions rapides (Résolveur DNS et SOA). Ce dernier peut stocké les records sur une base de données. Plusieurs bases de données sont compatible, tel que MySQL ou encore PostgreSQL.  Il fonctionne sur de nombreux dérivé de Unix, il possède une grande documentation ainsi qu'un configuration simple. Il est multiplateforme car accessible depuis un navigateur. [Source Unbound](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
-- CoreDNS : Il peut être écrit dans de nombreux environements en fonction de sa flexibilité. Il est sous la license Apache License Version 2. Il est très rapide et efficace. Grâce à ses plugins, cela le rend encore plus flexible.
+- CoreDNS : Il peut être écrit dans de nombreux environements en fonction de sa flexibilité. Il est sous la license Apache License Version 2. Il est très rapide et efficace. Grâce à ses plugins, cela le rend encore plus flexible. [Source CoreDNS](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#coredns-)
 
 Il existe d'autres solutions moins connues ou payante, tel que [DNS Made Easy](https://dnsmadeeasy.com) par exemple 
 
