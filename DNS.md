@@ -24,6 +24,7 @@
 - https://alternativeto.net/software/dnsmasq/about/
 - https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
 - https://www.drazzib.com/docs/admin/dnsmasq.html
+- https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux
 
 ## CoreDNS : 
 - https://coredns.io/plugins/dnssec/
