@@ -46,3 +46,12 @@ La  réputation de Bind n'est plus à prouver, en plus d'être stable, il est mu
 
 
 Bind permet aussi d'assurer le rôle de SOA et de Resolver
+
+# Configuration 
+
+- Installer docker sur notre VPS
+- Installer Bind9 sur notre VPS
+- Créer le dockerFile pour faire tourner Bind9 : 
+- Bind9 en tant que SOA externe. Nous devrons également configurer les fichiers suivants pour la zone qui nous est propre (2TL1-5): 
+- création d'un fichier de zone pour la notre
+- 
