@@ -18,6 +18,7 @@
 - https://www.nlnetlabs.nl/projects/unbound/about/
 - https://fr.wikipedia.org/wiki/Unbound
 - https://desgeeksetdeslettres.com/web/dns-unbound-tutoriel
+- https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
 
 ## Dnsmasq : 
 - https://en.wikipedia.org/wiki/Dnsmasq
