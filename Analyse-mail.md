@@ -57,5 +57,6 @@ Ce dernier possède énormément de documentation sur internet, tout en étant g
 
 Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovecot pour réaliser cela. La sécurisation est relativement simple à implémenter. 
 
+# Configuration 
 
 [source](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL)
