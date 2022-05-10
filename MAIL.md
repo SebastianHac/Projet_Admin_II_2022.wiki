@@ -27,3 +27,4 @@
 - https://mailtrap.io/blog/postfix-sendmail-exim/
 - https://hoststud.com/resources/comparison-between-mtas-postfix-vs-exim-vs-sendmail.158/
 - https://www.slant.co/versus/4995/4996/~exim_vs_postfix
+- https://www.exim.org
