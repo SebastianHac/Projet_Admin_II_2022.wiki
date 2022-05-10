@@ -51,7 +51,8 @@ Bind permet aussi d'assurer le rôle de SOA et de Resolver
 
 - Installer docker sur notre VPS
 - Installer Bind9 sur notre VPS
-- Créer le dockerFile pour faire tourner Bind9 : 
-- Bind9 en tant que SOA externe. Nous devrons également configurer les fichiers suivants pour la zone qui nous est propre (2TL1-5): 
+Créer le DockerFile pour faire tourner Bind9. Ce DockerFile contiendra les éléments suivants : 
+
+- Bind9 en tant que SOA externe. Nous devrons également configurer les fichiers suivants pour la zone qui nous est propre (2TL1-5,  2tl1-5.ephec-ti.be. ): 
 - création d'un fichier de zone pour notre zone
 - 
