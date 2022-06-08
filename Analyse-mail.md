@@ -59,4 +59,7 @@ Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovec
 
 # Configuration 
 
+- Créer le dockerfile contenant les infos suivantes :
+
+
 [source](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL)
