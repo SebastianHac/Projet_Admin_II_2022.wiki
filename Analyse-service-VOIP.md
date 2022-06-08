@@ -24,7 +24,20 @@ Notre client souhaite aussi que chaque employé profite d’une **boite vocale**
 
 Il existe beaucoup de solutions qui permettent de mettre en place un service de VoIP. J'ai décidé d'en retenir quelques-unes qui sont parmi les plus utilisées, les plus documentées et les plus stables du marché.
 
-## Solutions possibles
+## Tableau comparatif des solutions
+
+|        VoIP        | OS | Flux | SIP | Open Source |
+|-------------------|---------|--------|---------------|--------------|
+| Asterisk          |Linux/Mac OS| Audio, vidéo    | Oui             | Oui            | 
+| Elastix           | Linux     | Audio, vidéo    | Oui             | Oui            |
+| 3CX               | Linux, Windows     | Audio, vidéo      | Oui             | Non            | 
+| Avaya             | Windows      | Audio, vidéo    | Oui             | Non            |
+| Cisco IP Communicator| Windows     | Audio, vidéo      | Oui             | Non            |
+
+Ci-dessus se trouve un tableau non-exhaustif des solutions existantes mais tout de même les solutions les plus courantes. Il est évident que nous ne choisirons ni Avaya, ni Cisco car ils ne sont pas Open Source et peuvent être seulement mis en place sur une machine Windows.
+
+## Solutions Intéressantes
+
 ### Asterisk
 * N°1 mondial
 * Open Source
@@ -44,20 +57,6 @@ Il existe beaucoup de solutions qui permettent de mettre en place un service de 
 * Devenu payant depuis 2016
 
 Plus globalement, Asterisk est une solution Open source, gratuite qui nous permet de mettre en place un serveur VoIP qui dispose des fonctionnalités demandées par WoodyToys. C'est aussi la solution numéro 1 mondiale, on retrouve beaucoup d'informations sur le site d'Asterisk mais aussi beaucoup de retour positif et constructif sur le web concernant l'installation et la configuration du serveur.
-
-## Tableau comparatif des solutions
-
-|        VoIP        | OS | Flux | SIP | Open Source |
-|-------------------|---------|--------|---------------|--------------|
-| Asterisk          |Linux/Mac OS| Audio, vidéo    | Oui             | Oui            | 
-| Elastix           | Linux     | Audio, vidéo    | Oui             | Oui            |
-| 3CX               | Linux, Windows     | Audio, vidéo      | Oui             | Non            | 
-| Avaya             | Windows      | Audio, vidéo    | Oui             | Non            |
-| Cisco IP Communicator| Windows     | Audio, vidéo      | Oui             | Non            |
-
-Ci-dessus se trouve un tableau non-exhaustif des solutions existantes mais tout de même les solutions les plus courantes. Il est évident que nous ne choisirons ni Avaya, ni Cisco car ils ne sont pas Open Source et peuvent être seulement mis en place sur une machine Windows.
-
-NB : SIP (Session initiative protocol) permet de passer des appels PC/Mobile via internet (VoIP). La partie vraiment intéressante du protocole SIP est qu’il permet de réduire le coût des communications car les appels entre utilisateurs de ce protocole sont gratuits (et pas de lois restrictives, ni charges).Le protocole permet de passer aussi bien des appels en internes que des appels externes.
 
 ## Solution Choisie
 Nous avons décidé d’opter pour astérisk comme solution pour mettre en place un serveur VoIP. Nous avons fait ce choix basé sur les fonctionnalités requises pour la mise en place du prototype demandé, puisque Asterisk met à disposition :
