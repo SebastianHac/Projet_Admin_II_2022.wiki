@@ -50,9 +50,7 @@ Bind permet aussi d'assurer le rôle de SOA et de Resolver
 # Configuration 
 
 - Installer docker sur notre VPS
-- Installer Bind9 sur notre VPS
-Créer le DockerFile pour faire tourner Bind9. Ce DockerFile contiendra les éléments suivants : 
+- Créer le fichier de zone et le named.conf lié à la zone en question (l1-5.ephec-ti.be.)
+- Créer le dockerfile sur une image Ubuntu
+- Lancer le container sur base de l'image créée
 
-- Bind9 en tant que SOA externe. Nous devrons également configurer les fichiers suivants pour la zone qui nous est propre (2TL1-5,  2tl1-5.ephec-ti.be. ): 
-- création d'un fichier de zone pour notre zone
-- 
