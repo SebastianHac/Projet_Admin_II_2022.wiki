@@ -14,7 +14,7 @@ Notre client souhaite aussi que chaque employé profite d’une **boite vocale**
 
 * Un serveur VoIP
 * Un plan d'adressage pour la téléphonie IP
-* Enregistrer les messages vocaux
+* Permettre l'enregistrement de messages vocaux
 * Permettre la communication en interne ET en externe par ordinateur, smartphone, ...
 * (plan d'adressage après fusion avec entreprise concurrente)
 * (vidéoconférences, communication à partir de téléphone, passerelle SIP, ...)
