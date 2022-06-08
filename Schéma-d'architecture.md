@@ -20,6 +20,6 @@ Chaque section de l'entreprise possèdent son propre sous réseaux (/27), permet
 
 Chaque section peut avoir accès aux serveurs internes de l'entreprise en passant par un nouveau pare-feu, ajoutant une sécurité à la zone critique du réseaux.
 
-Dans cette zone de serveurs internes, nous retrouvons le SOA interne ainsi que la base de données.
+Dans cette zone de serveurs internes, nous retrouvons le SOA interne, résolveur ainsi que la base de données.
 
 
