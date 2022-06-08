@@ -53,4 +53,5 @@ Bind permet aussi d'assurer le rôle de SOA et de Resolver
 - Créer le fichier de zone et le named.conf lié à la zone en question (l1-5.ephec-ti.be.)
 - Créer le dockerfile sur base d'une image Ubuntu:latest
 - Lancer le container sur base de l'image créée
+- Tester le DNS à l'aide de DIG
 
