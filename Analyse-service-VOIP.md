@@ -45,12 +45,6 @@ Il existe beaucoup de solutions qui permettent de mettre en place un service de 
 
 Plus globalement, Asterisk est une solution Open source, gratuite qui nous permet de mettre en place un serveur VoIP qui dispose des fonctionnalités demandées par WoodyToys. C'est aussi la solution numéro 1 mondiale, on retrouve beaucoup d'informations sur le site d'Asterisk mais aussi beaucoup de retour positif et constructif sur le web concernant l'installation et la configuration du serveur.
 
-## Descriptif des solutions possibles
-
-### Asterisk
-
-C'est la solution la plus utilisée, il est le numéro 1 mondial et profite d'une documentation abondante. C'est un framework gratuit et open source qui permet de mettre en place et de configurer simplement un service VoIP. Via Asterisk, on utilise les hôtes comme serveurs de communication et cette dernière se fera par l'intermédiaire du protocole IP PBX.
-
 ## Tableau comparatif des solutions
 
 |        VoIP        | OS | Flux | SIP | Open Source |
