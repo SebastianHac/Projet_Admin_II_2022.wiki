@@ -6,8 +6,7 @@
 
 
 # Schéma
-* [Logique](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Schema-logique)
-* [Prototype](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Schema-prototype)
+* [Schéma d'architecture](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Schéma-d'architecture)
 
 
 # Service DNS
