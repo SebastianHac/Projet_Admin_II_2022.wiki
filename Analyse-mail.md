@@ -59,7 +59,15 @@ Postfix ne supportant pas les protocoles POP3/IMAP, nous devrons intégrer Dovec
 
 # Configuration 
 
-- Créer le dockerfile contenant les infos suivantes :
+- Disposer d'un DNS fonctionnel
+- Inclure dans le fichier de zone du DNS le MX pour le service mail
+- Installation de Postfix
+- Installation de Dovecot
+- Configuration de PostFix
+- configuration de Dovecot 
+- définir le nom de domaine de notre service mail
+- création des différentes adresses email pour les employés
+- tester l'envois de mails (vérification que l'envoie et la réception des mails est fonctionnels)
 
 
 [source](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/MAIL)
