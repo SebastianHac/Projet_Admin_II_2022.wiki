@@ -2,7 +2,7 @@
 
 Demande : 
 
-Les employés doivent avoir accès à internet, mais également aux services internes et extrnes. Tout ceci ce fera via un adressage IP.
+Les employés doivent avoir accès à internet, mais également aux services internes et externes. Tout ceci ce fera via un adressage IP.
 Il faut créer un service de résolution de nom pour l'entreprise, afin que cette dernière ne dépende pas d'un service extérieur.
 
 
