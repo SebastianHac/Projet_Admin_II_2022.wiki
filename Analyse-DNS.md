@@ -84,3 +84,9 @@ https://alternativeto.net/software/dnsmasq/?platform=windows
 consulté le 13/06/2022
 
 https://unbound.docs.nlnetlabs.nl/en/latest/
+
+### Article 2 : 
+
+consulté le 13/06/2022
+
+https://unbound-docs-nlnetlabs-nl.translate.goog/en/latest/?_x_tr_sl=en&_x_tr_tl=fr&_x_tr_hl=fr&_x_tr_pto=wapp
