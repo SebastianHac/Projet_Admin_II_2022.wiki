@@ -1,11 +1,9 @@
 # Besoin technique : 
 
-Les postes des employés doivent pouvoir accéder à Internet et également
-aux services internes et externes, via un adressage IP adéquat. L’entreprise
-souhaite ne pas dépendre de fournisseurs de services extérieurs pour la résolution de noms. Un contrôle du trafic web généré par les employés pourrait
-s’avérer intéressant.
-Au niveau du prototype, Mr Cooper souhaite que vous modélisiez quelques
-postes clients reprenant une configuration classique, afin de valider les fonctionnalités que vous aurez configurées.
+Demande : 
+
+Les employés doivent avoir accès à internet, mais également aux services internes et extrnes. Tout ceci ce fera via un adressage IP.
+Il faut créer un service de résolution de nom pour l'entreprise, afin que cette dernière ne dépende pas d'un service extérieur.
 
 
 source : cahier des charges
