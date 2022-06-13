@@ -62,3 +62,9 @@ Bind permet aussi d'assurer le rôle de SOA et de Resolver
 Consulté le : 13/06/2022
 
 https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
+
+## Article 2 :
+
+Consulté le : 13/06/2022
+
+https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
