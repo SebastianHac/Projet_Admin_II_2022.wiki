@@ -13,7 +13,7 @@ source : cahier des charges
 ### Analyse : 
 Nous aurons besoin d'un SOA externe, afin de répondre aux requêtes des clients, ainsi qu'on SOA interne pour les employés au sein de l'entreprise. Nous aurons également besoin d'un résolveur DNS pour les besoins internes de l'entreprise. Il existe [de nombreuses solutions](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/) à cela:
 
-- Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes ([1](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)), il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux ([1](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)). Il est pas configurable facilement ([2](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)). Disponible que sur linux. [source Dnsmasq](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#dnsmasq-2-)
+- Dnsmasq : Il possède un cache qui lui permet de garder en mémoire toute les requêtes ([1](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)), il est donc ultra rapide. Il peut faire du DHCP ainsi que du DNS, sur des petits réseaux ([1](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)). Il est pas configurable facilement ([2](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-1-)). Disponible que sur linux ([3](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/Analyse-DNS#article-3-)). [source Dnsmasq](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#dnsmasq-2-)
 
 - Unbound : Cette solution a l'avantage d'être multiplateforme. Il est très sécurisé ainsi que rapide. Bien que sa configuration soit très simple, ce dernier ne peut pas être un SOA. [source Unbound](https://github.com/SebastianHac/Projet_Admin_II_2022/wiki/DNS#unbound)
 
@@ -68,3 +68,9 @@ https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
 Consulté le : 13/06/2022
 
 https://doc.ubuntu-fr.org/configuration_serveur_dns_dhcp
+
+## Article 3 :
+
+Consulté le 13/06/2022
+
+https://alternativeto.net/software/dnsmasq/?platform=windows
